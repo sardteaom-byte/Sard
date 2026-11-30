@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Sard Band</title>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* 30x90mm trim + 2mm bleed each side = 34x94mm */
+  @page { size: 34mm 94mm; margin: 0; }
+  :root{
+    --paper:#EFE3CC;   /* كريمي كرافت */
+    --ink:#3A2418;     /* بني الشاي المخدّر */
+    --accent:#9C4A22;  /* نحاسي/لون الشاي */
+    --line:#3A241855;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:34mm;height:94mm;background:var(--paper)}
+  .bleed{width:34mm;height:94mm;padding:2mm;background:var(--paper);position:relative}
+  .trim{width:30mm;height:90mm;position:relative;color:var(--ink);
+        font-family:'Noto Naskh Arabic',serif;
+        display:flex;flex-direction:column;align-items:center;
+        padding:4.5mm 2.6mm 4mm}   /* safe zone داخلية */
+  .brand{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:30pt;line-height:1;margin-top:1mm}
+  .sub{font-size:5.6pt;letter-spacing:.2mm;color:var(--accent);margin-top:1.2mm;font-weight:600}
+  .orn{width:100%;display:flex;align-items:center;gap:1.2mm;margin:3mm 0 2.6mm}
+  .orn i{flex:1;height:.25mm;background:var(--line)}
+  .orn b{width:1.4mm;height:1.4mm;transform:rotate(45deg);background:var(--accent)}
+  h2{font-family:'Aref Ruqaa',serif;font-size:10.5pt;font-weight:700;line-height:1;margin-bottom:2.2mm}
+  .stats{display:flex;gap:1.4mm;width:100%;margin-bottom:2.6mm}
+  .stat{flex:1;border:.3mm solid var(--ink);border-radius:1.2mm;text-align:center;padding:1.3mm 0 1mm}
+  .stat .n{font-size:13pt;font-weight:700;line-height:1.05;color:var(--accent)}
+  .stat .u{font-size:5.6pt;font-weight:600;line-height:1.2}
+  ol{list-style:none;width:100%;counter-reset:s}
+  li{counter-increment:s;font-size:6.3pt;line-height:1.5;font-weight:500;
+     display:flex;gap:1mm;margin-bottom:1mm}
+  li::before{content:counter(s,arabic-indic);flex:none;width:3mm;height:3mm;border-radius:50%;
+     background:var(--ink);color:var(--paper);font-size:5pt;font-weight:700;
+     display:flex;align-items:center;justify-content:center;margin-top:.5mm}
+  li em{font-style:normal;font-weight:700;color:var(--accent)}
+  .foot{margin-top:auto;text-align:center;width:100%}
+  .foot .orn{margin:0 0 2mm}
+  .thanks{font-family:'Aref Ruqaa',serif;font-size:15pt;font-weight:700;line-height:1}
+  .tag{font-size:5.2pt;margin-top:1.3mm;opacity:.8}
+</style>
+</head>
+<body>
+<div class="bleed"><div class="trim">
+  <div class="brand">صَرد</div>
+  <div class="sub">شاي يُخدَّر على مهل</div>
+  <div class="orn"><i></i><b></b><i></i></div>
+
+  <h2>طريقة التحضير</h2>
+  <div class="stats">
+    <div class="stat"><div class="n">١٣</div><div class="u">جرام شاي</div></div>
+    <div class="stat"><div class="n">٢٥</div><div class="u">دقيقة تخدير</div></div>
+  </div>
+  <ol>
+    <li><span>اغلِ الماء، ثم اتركه <em>يركد</em> قليلًا.</span></li>
+    <li><span>أضف <em>١٣ جرام</em> من شاي صَرد.</span></li>
+    <li><span>اتركه يتخدّر ويهدأ <em>٢٥ دقيقة</em>.</span></li>
+    <li><span>السكر اختياري حسب رغبتك.</span></li>
+  </ol>
+
+  <div class="foot">
+    <div class="orn"><i></i><b></b><i></i></div>
+    <div class="thanks">بالعافية</div>
+    <div class="tag">صُنع لك بحُب</div>
+  </div>
+</div></div>
+</body>
+</html>
