@@ -20,29 +20,28 @@
         font-family:'Noto Naskh Arabic',serif;
         display:flex;flex-direction:column;align-items:center;
         padding:3.5mm 2.6mm 1.5mm}   /* safe zone داخلية */
-  .brand{width:17.5mm;display:block;margin-top:.3mm}
+  .brand{width:19mm;display:block;margin-top:.6mm}
   .sub{font-size:5.6pt;letter-spacing:.2mm;color:var(--accent);margin-top:1.2mm;font-weight:600}
-  .orn{width:100%;display:flex;align-items:center;gap:1.2mm;margin:2.4mm 0 2.1mm}
+  .orn{width:100%;display:flex;align-items:center;gap:1.2mm;margin:3.1mm 0 2.8mm}
   .orn i{flex:1;height:.25mm;background:var(--line)}
   .orn b{width:1.4mm;height:1.4mm;transform:rotate(45deg);background:var(--accent)}
-  h2{font-family:'Aref Ruqaa',serif;font-size:10.5pt;font-weight:700;line-height:1;margin-bottom:2.2mm}
-  .stats{display:flex;gap:1.4mm;width:100%;margin-bottom:2.6mm}
+  h2{font-family:'Aref Ruqaa',serif;font-size:10.5pt;font-weight:700;line-height:1;margin-bottom:2.8mm}
+  .stats{display:flex;gap:1.4mm;width:100%;margin-bottom:3.4mm}
   .stat{flex:1;border:.3mm solid var(--ink);border-radius:1.2mm;text-align:center;padding:1.3mm 0 1mm}
   .stat .n{font-family:'Aref Ruqaa',serif;font-size:15pt;font-weight:700;line-height:1;color:var(--accent);margin:-.6mm 0 1.4mm}
   .stat .u{font-size:5.6pt;font-weight:600;line-height:1.2}
   ol{list-style:none;width:100%;counter-reset:s}
   li{counter-increment:s;font-size:6.3pt;line-height:1.5;font-weight:500;
-     display:flex;gap:1mm;margin-bottom:.6mm}
+     display:flex;gap:1mm;margin-bottom:1.5mm}
   li::before{content:counter(s,arabic-indic);flex:none;width:3mm;height:3mm;border-radius:50%;
      background:var(--ink);color:var(--paper);font-family:'Aref Ruqaa',serif;font-size:6pt;font-weight:700;line-height:1;padding-bottom:.45mm;
      display:flex;align-items:center;justify-content:center;margin-top:.5mm}
   li em{font-style:normal;font-weight:700;color:var(--accent)}
   .foot{margin-top:auto;text-align:center;width:100%}
   .foot .orn{margin:0 0 1.2mm}
-  .thanks{font-family:'Aref Ruqaa',serif;font-size:15pt;font-weight:700;line-height:1}
   .tag{font-size:5.2pt;margin-top:1.3mm;opacity:.8}
   .bg{position:absolute;pointer-events:none;z-index:0;
-       width:var(--fw,31mm);left:var(--fx,1.5mm);top:var(--fy,31mm);
+       width:var(--fw,31mm);left:var(--fx,1.5mm);top:var(--fy,34mm);
        opacity:var(--fo,.13);
        -webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 100%);
                mask-image:linear-gradient(to bottom,#000 80%,transparent 100%)}
@@ -71,8 +70,6 @@
   </ol>
 
   <div class="foot">
-    <div class="orn"><i></i><b></b><i></i></div>
-    <div class="thanks">بالعافية</div>
     <svg class="pattern" viewBox="-901.9 38 1803.9 191" aria-hidden="true"><g fill="currentColor" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><polygon points="-1578,135 -1500,88 -1422,135 -1500,182"/><polygon points="-1418,90 -1338,135 -1418,180"/><polygon points="-1334,42 -1254,85 -1334,128"/><polygon points="-1166,42 -1246,85 -1166,128"/><polygon points="-1334,138 -1254,181 -1334,225"/><polygon points="-1166,138 -1246,181 -1166,225"/><polygon points="-1082,90 -1162,135 -1082,180"/><polygon points="-1078,135 -1000,88 -922,135 -1000,182"/><polygon points="-918,90 -838,135 -918,180"/><polygon points="-834,42 -754,85 -834,128"/><polygon points="-666,42 -746,85 -666,128"/><polygon points="-834,138 -754,181 -834,225"/><polygon points="-666,138 -746,181 -666,225"/><polygon points="-582,90 -662,135 -582,180"/><polygon points="-578,135 -500,88 -422,135 -500,182"/><polygon points="-418,90 -338,135 -418,180"/><polygon points="-334,42 -254,85 -334,128"/><polygon points="-166,42 -246,85 -166,128"/><polygon points="-334,138 -254,181 -334,225"/><polygon points="-166,138 -246,181 -166,225"/><polygon points="-82,90 -162,135 -82,180"/><polygon points="-78,135 0,88 78,135 0,182"/><polygon points="82,90 162,135 82,180"/><polygon points="166,42 246,85 166,128"/><polygon points="334,42 254,85 334,128"/><polygon points="166,138 246,181 166,225"/><polygon points="334,138 254,181 334,225"/><polygon points="418,90 338,135 418,180"/><polygon points="422,135 500,88 578,135 500,182"/><polygon points="582,90 662,135 582,180"/><polygon points="666,42 746,85 666,128"/><polygon points="834,42 754,85 834,128"/><polygon points="666,138 746,181 666,225"/><polygon points="834,138 754,181 834,225"/><polygon points="918,90 838,135 918,180"/><polygon points="922,135 1000,88 1078,135 1000,182"/><polygon points="1082,90 1162,135 1082,180"/><polygon points="1166,42 1246,85 1166,128"/><polygon points="1334,42 1254,85 1334,128"/><polygon points="1166,138 1246,181 1166,225"/><polygon points="1334,138 1254,181 1334,225"/><polygon points="1418,90 1338,135 1418,180"/></g></svg>
   </div>
 </div></div>
