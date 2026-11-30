@@ -8,10 +8,10 @@
   /* 30x90mm trim + 2mm bleed each side = 34x94mm */
   @page { size: 34mm 94mm; margin: 0; }
   :root{
-    --paper:#EFE3CC;   /* كريمي كرافت */
-    --ink:#3A2418;     /* بني الشاي المخدّر */
-    --accent:#9C4A22;  /* نحاسي/لون الشاي */
-    --line:#3A241855;
+    --paper:#F0EED3;   /* كريمي — من هوية صرد */
+    --ink:#49131E;     /* عنابي — من هوية صرد */
+    --accent:#7A2632;  /* درجة أفتح من العنابي */
+    --line:#49131E55;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{width:34mm;height:94mm;background:var(--paper)}
@@ -20,7 +20,7 @@
         font-family:'Noto Naskh Arabic',serif;
         display:flex;flex-direction:column;align-items:center;
         padding:4.5mm 2.6mm 4mm}   /* safe zone داخلية */
-  .brand{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:30pt;line-height:1;margin-top:1mm}
+  .brand{width:19mm;display:block;margin-top:.5mm}
   .sub{font-size:5.6pt;letter-spacing:.2mm;color:var(--accent);margin-top:1.2mm;font-weight:600}
   .orn{width:100%;display:flex;align-items:center;gap:1.2mm;margin:2.7mm 0 2.3mm}
   .orn i{flex:1;height:.25mm;background:var(--line)}
@@ -53,18 +53,18 @@
 </head>
 <body>
 <div class="bleed"><img class="bg" src="sard-figure.png" alt=""><div class="trim">
-  <div class="brand">صَرد</div>
+  <img class="brand" src="sard-logo.png" alt="صرد">
   <div class="sub">شاي يُخدَّر على مهل</div>
   <div class="orn"><i></i><b></b><i></i></div>
 
   <h2>طريقة التحضير</h2>
   <div class="stats">
-    <div class="stat"><div class="n">١٣</div><div class="u">جرام لكل لتر</div></div>
+    <div class="stat"><div class="n">١٣</div><div class="u">جرام في العلبة</div></div>
     <div class="stat"><div class="n">٢٥</div><div class="u">دقيقة تخدير</div></div>
   </div>
   <ol>
     <li><span>اغلِ <em>لترًا</em> من الماء، ثم اتركه <em>يركد</em> قليلًا.</span></li>
-    <li><span>أضف <em><span class="num">١٣</span> جرام</em> من شاي صَرد.</span></li>
+    <li><span>أضف <em>العلبة كاملة</em> <span style="white-space:nowrap">(<span class="num">١٣</span> جرام)</span>.</span></li>
     <li><span>اتركه يتخدّر ويهدأ <em><span class="num">٢٥</span> دقيقة</em>.</span></li>
     <li><span>السكر اختياري حسب رغبتك.</span></li>
   </ol>
@@ -72,7 +72,6 @@
   <div class="foot">
     <div class="orn"><i></i><b></b><i></i></div>
     <div class="thanks">بالعافية</div>
-    <div class="tag">صُنع لك بحُب</div>
   </div>
 </div></div>
 </body>
