@@ -41,10 +41,17 @@
   .foot .orn{margin:0 0 2mm}
   .thanks{font-family:'Aref Ruqaa',serif;font-size:15pt;font-weight:700;line-height:1}
   .tag{font-size:5.2pt;margin-top:1.3mm;opacity:.8}
+  .bg{position:absolute;pointer-events:none;z-index:0;
+       width:var(--fw,46mm);left:var(--fx,-10mm);top:var(--fy,2mm);
+       opacity:var(--fo,.13);
+       -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 98%);
+               mask-image:linear-gradient(to bottom,#000 55%,transparent 98%)}
+  .bleed{overflow:hidden}
+  .trim{z-index:1}
 </style>
 </head>
 <body>
-<div class="bleed"><div class="trim">
+<div class="bleed"><img class="bg" src="sard-figure.png" alt=""><div class="trim">
   <div class="brand">صَرد</div>
   <div class="sub">شاي يُخدَّر على مهل</div>
   <div class="orn"><i></i><b></b><i></i></div>
